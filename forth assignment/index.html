@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+        
+      }
+    </style>
+  </head>
+  <body class="bg-gray-800 text-gray-400 select-none">
+    <div class="flex justify-between items-start p-4 gap-4 bg-slate-900 relative">
+      <h2
+        class="text-xl font-bold bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent"
+      >
+        myApp
+      </h2>
+      <div class="flex justify-center items-center ">
+        <div class="font font-bold bg-gradient-to-r from-blue-500 to-purple-600 bg-clip-text text-transparent md:hidden cursor-pointer  hover:from-green-500 hover:to-blue-800" id="onClick">
+            click
+        </div>
+        <div class="flex gap-4 absolute -left-full top-16 bg-slate-500 flex-col w-full font-bold md:bg-transparent md:flex-row md:left-0 md:relative md:top-0 transition-[left] " id="theContend">
+          <a href="" class="hover:bg-gray-400 p-4 md:p-0 md:hover:bg-transparent hover:text-white transition-colors">Home</a>
+          <a href="" class="hover:bg-gray-400 p-4 md:p-0 md:hover:bg-transparent hover:text-white transition-colors">About</a>
+          <a href="" class="hover:bg-gray-400 p-4 md:p-0 md:hover:bg-transparent hover:text-white transition-colors">Sing in</a>
+          <a href="" class="hover:bg-gray-400 p-4 md:p-0 md:hover:bg-transparent hover:text-white transition-colors">Sing up</a>
+        </div>
+      </div>
+    </div>
+    <script src="index.js"></script> 
+  </body>
+</html>
+`
